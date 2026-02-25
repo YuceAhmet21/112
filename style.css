@@ -1,0 +1,12 @@
+*{box-sizing:border-box;margin:0;padding:0;font-family:Segoe UI,sans-serif}
+body{min-height:100vh;background:url("bg-game.jpg") no-repeat center center fixed;background-size:cover;display:flex;justify-content:center;align-items:center}
+.screen{width:100%;max-width:520px;padding:24px;backdrop-filter:blur(12px);background:rgba(0,0,0,.65);border-radius:18px;border:1px solid rgba(255,255,255,.2);text-align:center}
+.title{font-size:32px;font-weight:bold;color:gold;margin-bottom:20px;text-shadow:0 0 10px rgba(255,215,0,.8)}
+.btn{width:100%;padding:14px;margin:8px 0;font-size:18px;font-weight:bold;border-radius:14px;cursor:pointer;border:none;transition:.2s}
+.btn-101{background:#0057ff;color:yellow}
+.btn-okey{background:yellow;color:#0057ff}
+.btn-mode{background:#111;color:gold;border:2px solid gold}
+.btn-back{background:crimson;color:white;margin-top:16px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.score-btn{background:#111;color:gold;border:2px solid gold;padding:10px;border-radius:12px;font-weight:bold}
+.btn:hover,.score-btn:hover{transform:scale(1.05)}
